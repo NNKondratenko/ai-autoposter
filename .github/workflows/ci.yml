@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Typecheck, tests, offline preview
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run preview -- --fixtures
+      - uses: actions/upload-artifact@v6
+        with:
+          name: preview
+          path: out/preview.html
+
+  docker:
+    name: Docker image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t ai-autoposter:ci .
+      - name: Config loads inside the image
+        run: docker run --rm ai-autoposter:ci node --disable-warning=ExperimentalWarning --input-type=module -e "import { loadConfig } from './src/config.ts'; const c = loadConfig(); console.log('ok', c.sources.length, 'sources, mode', c.mode)"

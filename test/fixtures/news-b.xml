@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fictional sample Atom feed. The first entry is the same bakery story as in news-a.xml, told by another outlet. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Бизнес Демо</title>
+  <entry>
+    <title>Нейросеть помогла сети пекарен сократить списания на 18%</title>
+    <link rel="alternate" href="https://business.example/news/bakery-ai"/>
+    <published>2026-11-15T08:10:00Z</published>
+    <summary type="html">&lt;p&gt;Сеть пекарен внедрила прогноз спроса на основе ИИ.&lt;/p&gt;</summary>
+  </entry>
+  <entry>
+    <title>ИИ-ассистент для юристов: как фирма из 12 человек ускорила проверку договоров</title>
+    <link rel="alternate" href="https://business.example/cases/legal-assistant"/>
+    <published>2026-11-15T09:05:00Z</published>
+    <content type="html">&lt;p&gt;Небольшая юридическая фирма подключила ассистента на основе большой языковой модели: он находит в договорах рискованные пункты и предлагает правки по шаблонам фирмы.&lt;/p&gt;&lt;p&gt;Проверка типового договора сократилась с 40 до 10 минут. Финальное решение по-прежнему принимает юрист, а данные клиентов не покидают серверов фирмы.&lt;/p&gt;&lt;img src="https://picsum.photos/seed/legal/800/450"&gt;</content>
+  </entry>
+  <entry>
+    <title>Маркетплейсы начали маркировать карточки товаров, созданные нейросетью</title>
+    <link rel="alternate" href="https://business.example/news/marketplace-ai-labels"/>
+    <published>2026-11-15T06:45:00Z</published>
+    <summary type="html">Крупные площадки добавили пометку для описаний и фото, сгенерированных ИИ. Продавцов просят указывать это при загрузке карточки; за скрытую генерацию могут снизить позиции в поиске.</summary>
+  </entry>
+</feed>

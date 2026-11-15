@@ -1,0 +1,29 @@
+{
+  "name": "ai-autoposter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Finds news and videos on a topic, rewrites them with Claude and posts to a Telegram channel and a VK group: schedule, de-duplication, optional moderation.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/main.ts run",
+    "once": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/main.ts once",
+    "preview": "node --env-file-if-exists=.env --disable-warning=ExperimentalWarning src/main.ts preview",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.ts",
+    "typecheck": "tsc -p .",
+    "check": "npm run typecheck && npm test"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "fast-xml-parser": "^5.12.1",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^7.0.2"
+  }
+}

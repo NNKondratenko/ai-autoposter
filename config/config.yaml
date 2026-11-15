@@ -1,0 +1,30 @@
+# What the channel is about: the AI picks and rewrites material for this topic and audience.
+topic: искусственный интеллект и нейросети на практике — инструменты, кейсы внедрения в бизнесе, новости крупных моделей
+audience: предприниматели и менеджеры, которые хотят применять ИИ в работе
+style: коротко и по делу, 2–4 предложения, без кликбейта, объясняй простыми словами, чем это полезно
+hashtags: [ИИ]
+
+# Cheap filter before the AI (saves tokens): an item must mention at least one keyword.
+keywords: [ИИ, нейросет, искусственн, GPT, Claude, LLM, машинн, модел, агент]
+stopwords: [реклама, промокод, скидк, вебинар, курс за]
+
+# mode: review — drafts come to you in Telegram with buttons; auto — straight to the queue.
+mode: review
+minScore: 6
+
+sources:
+  - { name: Хабр · ИИ, url: "https://habr.com/ru/rss/hubs/artificial_intelligence/articles/" }
+  - { name: Хабр · Машинное обучение, url: "https://habr.com/ru/rss/hubs/machine_learning/articles/" }
+  # YouTube channel: https://www.youtube.com/feeds/videos.xml?channel_id=<ID>  (kind: video)
+  # VK group or Telegram channel as RSS: RSSHub (https://docs.rsshub.app), e.g. https://rsshub.app/telegram/channel/<name>
+
+schedule:
+  everyMinutes: 20
+  postingHours: "08:00-23:00"
+  tz: Europe/Moscow
+  maxPerDay: 12
+  minGapMinutes: 45
+  maxAgeHours: 24
+
+ai:
+  model: claude-opus-5-5

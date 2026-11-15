@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Shape of a YouTube channel feed (https://www.youtube.com/feeds/videos.xml?channel_id=…), fictional videos. -->
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/" xmlns="http://www.w3.org/2005/Atom">
+  <title>ИИ на практике</title>
+  <entry>
+    <id>yt:video:DEMO0000001</id>
+    <yt:videoId>DEMO0000001</yt:videoId>
+    <title>Как настроить ИИ-агента для обработки заявок за 15 минут</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=DEMO0000001"/>
+    <published>2026-11-15T08:00:00+00:00</published>
+    <media:group>
+      <media:title>Как настроить ИИ-агента для обработки заявок за 15 минут</media:title>
+      <media:thumbnail url="https://picsum.photos/seed/agent/480/360" width="480" height="360"/>
+      <media:description>Пошагово собираем агента, который читает заявки из почты, отвечает на типовые вопросы и передаёт сложные случаи менеджеру. Без программирования.</media:description>
+    </media:group>
+  </entry>
+  <entry>
+    <id>yt:video:DEMO0000002</id>
+    <yt:videoId>DEMO0000002</yt:videoId>
+    <title>Влог: поездка на дачу</title>
+    <link rel="alternate" href="https://www.youtube.com/watch?v=DEMO0000002"/>
+    <published>2026-11-15T07:00:00+00:00</published>
+    <media:group>
+      <media:thumbnail url="https://picsum.photos/seed/dacha/480/360" width="480" height="360"/>
+      <media:description>Отдыхаем, жарим шашлыки.</media:description>
+    </media:group>
+  </entry>
+</feed>
