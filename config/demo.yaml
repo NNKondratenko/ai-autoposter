@@ -1,4 +1,4 @@
-# Offline demo (npm run preview -- --fixtures): sample feeds from test/fixtures.
+# Offline sample (npm run preview -- --fixtures): sample feeds from test/fixtures.
 topic: искусственный интеллект и нейросети на практике — инструменты, кейсы внедрения в бизнесе
 audience: предприниматели и менеджеры
 style: коротко и по делу, 2–4 предложения
@@ -8,8 +8,8 @@ stopwords: [промокод, скидк]
 mode: auto
 minScore: 5
 sources:
-  - { name: Техновости Демо, url: "https://fixture/news-a.xml" }
-  - { name: Бизнес Демо, url: "https://fixture/news-b.xml" }
+  - { name: Техновости, url: "https://fixture/news-a.xml" }
+  - { name: Деловой вестник, url: "https://fixture/news-b.xml" }
   - { name: Канал «ИИ на практике», url: "https://fixture/youtube.xml", kind: video }
 schedule:
   postingHours: "00:00-23:59"

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- Fictional sample Atom feed. The first entry is the same bakery story as in news-a.xml, told by another outlet. -->
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>Бизнес Демо</title>
+  <title>Деловой вестник</title>
   <entry>
     <title>Нейросеть помогла сети пекарен сократить списания на 18%</title>
     <link rel="alternate" href="https://business.example/news/bakery-ai"/>

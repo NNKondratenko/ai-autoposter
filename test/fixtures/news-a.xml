@@ -2,7 +2,7 @@
 <!-- Fictional sample feed for tests and the offline demo. -->
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel>
-  <title>Техновости Демо</title>
+  <title>Техновости</title>
   <link>https://technews.example/</link>
   <item>
     <title>Сеть пекарен сократила списания на 18% с помощью нейросети для прогноза спроса</title>
